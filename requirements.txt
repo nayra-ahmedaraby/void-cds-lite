@@ -1,0 +1,15 @@
+# The four the system runs on.
+pymupdf>=1.24            # PDF parsing, and the page view under each citation
+numpy>=1.26              # vector maths; the index is one .npy file
+sentence-transformers>=3.0   # embeddings (BAAI/bge-small-en-v1.5)
+streamlit>=1.35          # the workspace
+
+# Reads .env locally. On Streamlit Cloud the keys come from Secrets instead,
+# and config.py copies them into the environment.
+python-dotenv>=1.0
+
+# Deliberately not here, and both were before:
+#   anthropic  - unused; every provider is called over its HTTP API with urllib
+#   chromadb   - the optional second vector backend. numpy is the default, and
+#                pulling a database into a cloud build to leave it unused costs
+#                every visitor a slower cold start.

@@ -1,0 +1,15 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "n_chunks": 93,
+  "dim": 384,
+  "documents": [
+    "D1",
+    "D2"
+  ],
+  "restricted_documents": [],
+  "vector_store": "numpy",
+  "chunk_target_tokens": 500,
+  "chunk_overlap_tokens": 80,
+  "population_tagging": 2,
+  "_public_build": "WHO documents only. NICE NG28 is licensed for local indexing and is not redistributable, so it is not in this deployment."
+}

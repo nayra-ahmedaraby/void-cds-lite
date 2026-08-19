@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 void
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This licence covers the code only.
+
+The guideline documents under data/raw/ are published by the World Health
+Organization and carry their own terms:
+
+  Diagnosis and management of type 2 diabetes (HEARTS-D). Geneva: World Health
+  Organization; 2020 (WHO/UCN/NCD/20.1). Licence: CC BY-NC-SA 3.0 IGO.
+
+  Guidelines on second- and third-line medicines and type of insulin for the
+  control of blood glucose levels in non-pregnant adults with diabetes
+  mellitus. Geneva: World Health Organization; 2018. Licence: CC BY-NC-SA
+  3.0 IGO.
+
+CC BY-NC-SA 3.0 IGO permits redistribution with attribution, for
+non-commercial use, under the same terms. Attribution travels in the metadata
+of every indexed chunk and is displayed wherever a passage is quoted.
+
+NICE NG28 is not included in this repository. See sources.json, D3.

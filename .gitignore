@@ -1,0 +1,19 @@
+# This is the public build. It indexes the two WHO documents only
+# (CC BY-NC-SA 3.0 IGO, redistributable with attribution), so data/ is
+# committed on purpose: without it the deployed app has no index and can only
+# tell visitors to run a command they have no terminal for.
+#
+# NICE NG28 is excluded at source - see sources.json, D3. If you add it back,
+# restore these two lines before committing anything:
+#     data/raw/
+#     data/index/
+eval/report.json
+
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Chroma persistent collection - rebuildable, and holds NICE text
+data/index/chroma/
+chroma_db/
