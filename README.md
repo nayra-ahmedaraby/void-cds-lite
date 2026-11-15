@@ -19,6 +19,13 @@ Two documents, two jobs: this one is what it is, how to run it and where
 everything lives; `ARCHITECTURE.md` is the diagram, the five decisions and the
 defect log. Read "Running it" below before the first run in a new folder.
 
+## Portfolio report
+
+The [project report](docs/portfolio/PROJECT_REPORT.md) explains the architecture,
+evidence handling, safety tiers, and evaluation limits. A LinkedIn ready
+[PDF version](docs/portfolio/PROJECT_REPORT.pdf) and dark mode application
+screenshots are included in `docs/portfolio/`.
+
 ## Beyond the brief
 
 The brief asks for four layers, citations and a refusal path. These were built on
